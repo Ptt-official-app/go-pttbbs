@@ -42,7 +42,7 @@ func TDeepEqual(t *testing.T, prompt string, got interface{}, expected interface
 
 		zerothVal := valueOfGot.Index(0)
 		zerothKind := zerothVal.Kind()
-		if zerothKind != reflect.Ptr && zerothKind != reflect.Array && zerothKind != reflect.Slice {
+		if zerothKind != reflect.Pointer && zerothKind != reflect.Array && zerothKind != reflect.Slice {
 			for i := 0; i < lenGot; i++ {
 				gotVal := valueOfGot.Index(i).Interface()
 				if i >= lenExpect {
@@ -75,7 +75,7 @@ func TDeepEqual(t *testing.T, prompt string, got interface{}, expected interface
 		return
 	}
 
-	if gotKind != reflect.Ptr && gotKind != reflect.Interface {
+	if gotKind != reflect.Pointer && gotKind != reflect.Interface {
 		if !reflect.DeepEqual(got, expected) {
 			t.Errorf("%v: (%v/%v) expected: (%v/%v)", prompt, got, gotKind, expected, expectedKind)
 		}
@@ -139,7 +139,7 @@ func tDeepEqualValue(t *testing.T, fieldName string, got reflect.Value, expected
 		return
 	}
 
-	if gotKind == reflect.Ptr {
+	if gotKind == reflect.Pointer {
 		TDeepEqual(t, fieldName, gotValue, expectedValue)
 		return
 	}
