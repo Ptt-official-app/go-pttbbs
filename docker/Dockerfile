@@ -1,4 +1,4 @@
-FROM golang:1.25.11-trixie
+FROM golang:1.26.11-trixie
 
 # from https://github.com/bbsdocker/imageptt
 RUN set -x && \
