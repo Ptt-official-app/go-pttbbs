@@ -1,6 +1,6 @@
 services:
   go-pttbbs:
-    image: pttofficialapps/go-pttbbs:v0.26.12
+    image: pttofficialapps/go-pttbbs:v0.26.13
     ports:
       - "127.0.0.1:3456:3456"
     restart: always
