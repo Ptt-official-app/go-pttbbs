@@ -4,7 +4,7 @@ go 1.26.11
 
 require (
 	github.com/gin-gonic/gin v1.12.0
-	github.com/go-viper/encoding/ini v0.1.1
+	github.com/go-viper/encoding/ini v0.2.0
 	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/google/go-querystring v1.2.0
 	github.com/google/uuid v1.6.0
@@ -55,5 +55,5 @@ require (
 	golang.org/x/sys v0.48.0 // indirect
 	golang.org/x/text v0.42.0 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20260817212433-ac3dfec99bb1 // indirect
-	gopkg.in/ini.v1 v1.67.0 // indirect
+	gopkg.in/ini.v1 v1.68.0 // indirect
 )
